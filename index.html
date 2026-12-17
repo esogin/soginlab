@@ -1,14 +1,23 @@
 ---
 title: Home
+main_class: home
 ---
 <section class="hero">
   <h1>Exploring <strong>how environment</strong> and <strong>host processes</strong> shape the assemblage of <strong>complex microbiomes</strong> across <strong>marine ecosystems</strong>.</h1>
 </section>
 
-<!-- Photos come from _data/gallery.yml -->
+<!--
+  PHOTO GALLERY: every image in assets/images/gallery/ is shown automatically,
+  in file-name order. To add a photo, just upload it to that folder.
+  (See USER_MANUAL.md, "Edit the home page text and photo gallery".)
+-->
+{% assign gallery = site.static_files | where_exp: "f", "f.path contains '/assets/images/gallery/'" | sort: "path" %}
 <section class="gallery">
-  {% for photo in site.data.gallery %}
-    <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+  {% for f in gallery %}
+    {% assign ext = f.extname | downcase %}
+    {% if ext == ".jpg" or ext == ".jpeg" or ext == ".png" or ext == ".gif" or ext == ".webp" %}
+      <figure class="reveal"><img src="{{ f.path | relative_url }}" alt="{{ f.basename | replace: '-', ' ' | replace: '_', ' ' }}" loading="lazy"></figure>
+    {% endif %}
   {% endfor %}
 </section>
 
@@ -16,3 +25,18 @@ title: Home
   <h3><strong>All life exchanges molecules with the environment</strong>. These molecules link organisms and impact the function, health, and sustainability of ecosystems. As microbial ecologists, we study how microorganisms interact with one another, eukaryotic hosts, and their habitat.</h3>
   <p><a class="button" href="{{ '/projects/' | relative_url }}">Research</a></p>
 </section>
+
+<script>
+  // Fade each photo in as it scrolls into view (like the Squarespace gallery).
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('is-visible'); }); return; }
+    document.documentElement.classList.add('js-reveal');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>

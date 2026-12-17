@@ -22,7 +22,7 @@ in a web browser on github.com.
    - [Add a paper](#54-add-a-paper)
    - [Edit or remove a paper](#55-edit-or-remove-a-paper)
    - [Edit the Projects page](#56-edit-the-projects-page)
-   - [Edit the home page text and photo strip](#57-edit-the-home-page-text-and-photo-strip)
+   - [Edit the home page text and photo gallery](#57-edit-the-home-page-text-and-photo-gallery)
    - [Edit the Code of Conduct](#58-edit-the-code-of-conduct)
    - [Edit the Teaching page / add a course](#59-edit-the-teaching-page--add-a-course)
    - [Edit the "Join Us" section](#510-edit-the-join-us-section)
@@ -64,7 +64,6 @@ soginlab/
 ├── _config.yml            Site title, web address, email & social links
 ├── _data/
 │   ├── team.yml           ★ Lab members and alumni (Team page)
-│   ├── gallery.yml        ★ Photo strip on the home page
 │   └── navigation.yml     The top menu
 ├── _papers/               ★ One file per paper (Papers page)
 │   └── _TEMPLATE.md.txt   Copy this to add a paper
@@ -80,7 +79,7 @@ soginlab/
 │   ├── images/            All pictures, in sub-folders:
 │   │   ├── team/            people photos
 │   │   ├── papers/          paper thumbnails & figures
-│   │   ├── gallery/         home page photo strip
+│   │   ├── gallery/       ★ home page photos (shown automatically)
 │   │   ├── projects/        Projects page photos
 │   │   └── teaching/        course photos
 │   ├── files/             PDFs (CVs etc.)
@@ -264,21 +263,43 @@ Paragraph text in Markdown…
 - Putting the `<img …>` line *after* the text block (as in "Our Approach")
   puts the photo on the right instead of the left.
 
-### 5.7 Edit the home page text and photo strip
+### 5.7 Edit the home page text and photo gallery
 
-- **Headline and mission text:** open `index.html` and edit the sentences.
-  Words wrapped in `<strong>…</strong>` appear bold.
-- **Photo strip:** upload photos to `assets/images/gallery/`, then open
-  `_data/gallery.yml` and add (or remove) a pair of lines:
+**Add a photo to the home page gallery — just upload it.**
 
-  ```yaml
-  - image: /assets/images/gallery/12.jpg
-    alt: Short description of the photo
-  ```
+1. In the repository, open `assets` → `images` → `gallery`.
+2. Click **Add file → Upload files**, drag in one or more photos, and click
+   **Commit changes**.
 
-  Photos are shown in black-and-white and turn to color when you hover over
-  them. To show them always in color, delete the line containing
-  `filter: grayscale(100%);` in `assets/css/style.css`.
+That's it — every image in that folder appears in the gallery automatically.
+No other file needs editing.
+
+- **Order:** photos are shown in file-name order. They are currently named
+  `01.jpg` … `11.jpg`, so name new ones `12.jpg`, `13.jpg`, … to add them at the
+  end, or e.g. `00-boat.jpg` to put one first. (Names are sorted
+  alphabetically, so `2.jpg` would come *after* `11.jpg` — use two digits.)
+- **Remove a photo:** open it in the `gallery` folder, click the **…** menu →
+  **Delete file**, and commit.
+- **Formats:** `.jpg`, `.jpeg`, `.png`, `.gif` and `.webp`. iPhone `.HEIC`
+  photos don't display in browsers — export them as JPEG first
+  (on a Mac: open in Preview → File → Export → JPEG).
+- **Size:** resize to about 1500–2000 px on the long side before uploading so
+  the page stays fast (see [section 4](#4-uploading-images-and-pdfs)).
+- Any shape works — tall, wide or square. Photos are never cropped; they are
+  stacked in 3 columns (2 on tablets, 1 on phones) and fade in as you scroll.
+- Photos are shown in black and white and turn to color when you hover over
+  them. To keep them black and white on hover, delete the line marked
+  `delete this line…` in `assets/css/style.css`; to show them in color all
+  the time, also delete `filter: grayscale(100%);` on the line above it.
+- The dark background behind the gallery is `background: #1c1c1c;` in the
+  `.gallery` section of `assets/css/style.css`.
+
+**Change the headline or mission text:** open `index.html` and edit the
+sentences. Words wrapped in `<strong>…</strong>` appear bold. The text sizes
+are set in `assets/css/style.css` under `/* ---------- Home ---------- */`
+(`.hero h1` for the headline, `.mission h3` for the paragraph). Each uses
+`clamp(smallest, scaling, largest)` — raise the last number (e.g. `4rem` →
+`4.5rem`) to make the text bigger on large screens.
 
 ### 5.8 Edit the Code of Conduct
 
