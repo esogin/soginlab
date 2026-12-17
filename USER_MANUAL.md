@@ -4,7 +4,7 @@ This manual explains how the Sogin Lab website works and how to update it.
 **You do not need to install anything.** Every change in this manual can be made
 in a web browser on github.com.
 
-- **Live site:** <https://esogin.github.io/soginlab/>
+- **Live site:** <https://www.soginlab.com/>
 - **Source files (this repository):** <https://github.com/esogin/soginlab>
 
 ---
@@ -384,38 +384,37 @@ visitors. Fix the file and commit again.
 
 ## 8. Using a custom domain (e.g. soginlab.com)
 
-Right now the site lives at `https://esogin.github.io/soginlab/`. To serve it
-at `www.soginlab.com` instead (and retire Squarespace):
+**This is already set up.** The site is served at **https://www.soginlab.com**.
+`soginlab.com` (without www) and the old address
+`https://esogin.github.io/soginlab/` both forward there automatically.
+It was set up in December 2026 like this, for reference:
 
-1. **Edit `_config.yml`:** change
+- **`_config.yml`:** `url: "https://www.soginlab.com"` and `baseurl: ""`
+  (`baseurl` must stay empty while the site is at the root of a domain).
+- **`CNAME` file** at the top of the repository contains `www.soginlab.com`.
+  Don't delete it — it tells GitHub which domain the site belongs to.
+- **GitHub → repository Settings → Pages:** Custom domain = `www.soginlab.com`,
+  **Enforce HTTPS** ticked.
+- **Domain registration and DNS:** soginlab.com is registered with
+  **Squarespace Domains** (account.squarespace.com → Domains → soginlab.com →
+  DNS). The Squarespace Defaults were deleted and these custom records added:
 
-   ```yaml
-   url: "https://www.soginlab.com"
-   baseurl: ""
-   ```
+  | Type  | Name  | Data               |
+  |-------|-------|--------------------|
+  | A     | `@`   | `185.199.108.153`  |
+  | A     | `@`   | `185.199.109.153`  |
+  | A     | `@`   | `185.199.110.153`  |
+  | A     | `@`   | `185.199.111.153`  |
+  | CNAME | `www` | `esogin.github.io` |
 
-   and commit. (`baseurl` must be empty when the site is at the root of
-   a domain.)
-2. **In GitHub:** repository **Settings → Pages → Custom domain**, enter
-   `www.soginlab.com`, click **Save**. GitHub creates a `CNAME` file for you.
-3. **At your domain provider** (wherever soginlab.com is registered — if it
-   was bought through Squarespace, that's Squarespace → Domains → DNS
-   settings), remove the existing Squarespace records and add:
+**Keeping the domain:** the domain renews every year at Squarespace (next
+renewal: August 2027). Make sure **auto-renew** is on under Domains — if the
+domain lapses, the website goes offline. Cancelling the old Squarespace
+*website* plan is fine; **never cancel the domain itself**.
 
-   | Type  | Host / Name | Value |
-   |-------|-------------|-------|
-   | CNAME | `www`       | `esogin.github.io` |
-   | A     | `@`         | `185.199.108.153` |
-   | A     | `@`         | `185.199.109.153` |
-   | A     | `@`         | `185.199.110.153` |
-   | A     | `@`         | `185.199.111.153` |
-
-4. Wait (DNS can take from minutes up to 24–48 hours), then return to
-   **Settings → Pages** and tick **Enforce HTTPS** once it becomes available.
-
-Keep your Squarespace site running until the new domain works, then cancel
-the Squarespace *website* plan — but **do not let the domain registration
-lapse**.
+**If you ever stop using the domain:** in **Settings → Pages**, remove the
+custom domain, delete the `CNAME` file, and in `_config.yml` set
+`url: "https://esogin.github.io"` and `baseurl: "/soginlab"`.
 
 ---
 
@@ -433,7 +432,7 @@ before they go live:
    jekyll serve
    ```
 
-4. Open <http://localhost:4000/soginlab/> in your browser. The preview
+4. Open <http://localhost:4000/> in your browser. The preview
    refreshes when you save a file.
 
 ---
@@ -445,9 +444,10 @@ GitHub username. They can then follow this manual to update their own bio
 and add papers. You can see who changed what in the commit history.
 
 (Alternatively, the repository can be transferred to the `soginlab` GitHub
-organization: **Settings → General → Danger Zone → Transfer**. The web address
-would then become `https://soginlab.github.io/soginlab/`; update `url` in
-`_config.yml` to `https://soginlab.github.io` if you do.)
+organization: **Settings → General → Danger Zone → Transfer**. The site stays
+at www.soginlab.com, but you must change the DNS `www` CNAME record (section 8)
+from `esogin.github.io` to `soginlab.github.io`, then re-enter the custom domain
+under **Settings → Pages** of the transferred repository.)
 
 ---
 

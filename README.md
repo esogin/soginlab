@@ -1,7 +1,7 @@
 # Sogin Lab website
 
 Source for the Sogin Lab @ UC Riverside website, hosted on GitHub Pages:
-**<https://esogin.github.io/soginlab/>**
+**<https://www.soginlab.com/>**
 
 **To update the site, see the [User Manual](USER_MANUAL.md).**
 

@@ -10,8 +10,8 @@ description: >-
 
 # Web address. If the repository is renamed or a custom domain is added,
 # update these two lines (see USER_MANUAL.md, "Using a custom domain").
-url: "https://esogin.github.io"
-baseurl: "/soginlab"
+url: "https://www.soginlab.com"
+baseurl: ""
 
 # Contact and social links (shown in the header and footer)
 email: maggies@ucr.edu
