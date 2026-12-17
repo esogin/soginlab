@@ -24,11 +24,10 @@ in a web browser on github.com.
    - [Edit the Projects page](#56-edit-the-projects-page)
    - [Edit the home page text and photo gallery](#57-edit-the-home-page-text-and-photo-gallery)
    - [Edit the Code of Conduct](#58-edit-the-code-of-conduct)
-   - [Edit the Teaching page / add a course](#59-edit-the-teaching-page--add-a-course)
-   - [Edit the "Join Us" section](#510-edit-the-join-us-section)
-   - [Change the menu](#511-change-the-menu)
-   - [Change the email, Twitter/X or GitHub links](#512-change-the-email-twitterx-or-github-links)
-   - [Change colors and fonts](#513-change-colors-and-fonts)
+   - [Edit the "Join Us" section](#59-edit-the-join-us-section)
+   - [Change the menu](#510-change-the-menu)
+   - [Change the email, Twitter/X or GitHub links](#511-change-the-email-twitterx-or-github-links)
+   - [Change colors and fonts](#512-change-colors-and-fonts)
 6. [Formatting cheat sheet (Markdown)](#6-formatting-cheat-sheet-markdown)
 7. [Rules for the `.yml` data files](#7-rules-for-the-yml-data-files)
 8. [Using a custom domain (e.g. soginlab.com)](#8-using-a-custom-domain-eg-soginlabcom)
@@ -72,16 +71,12 @@ soginlab/
 ├── projects.md            ★ Projects page
 ├── code-of-conduct.md     ★ Code of Conduct page
 ├── papers.html            Papers grid (built automatically from _papers/)
-├── teaching-2/
-│   ├── index.html         Teaching page (list of courses)
-│   └── bio119.md          Bio119 course page
 ├── assets/
 │   ├── images/            All pictures, in sub-folders:
 │   │   ├── team/            people photos
 │   │   ├── papers/          paper thumbnails & figures
 │   │   ├── gallery/       ★ home page photos (shown automatically)
-│   │   ├── projects/        Projects page photos
-│   │   └── teaching/        course photos
+│   │   └── projects/        Projects page photos
 │   ├── files/             PDFs (CVs etc.)
 │   └── css/style.css      Colors, fonts, layout
 ├── _layouts/, _includes/  Page templates (rarely need editing)
@@ -91,7 +86,7 @@ soginlab/
 ★ = the files you will edit most often.
 
 Page addresses match the old Squarespace site, e.g. `/team/`, `/papers/`,
-`/papers/sg-sugars/`, `/teaching-2/bio119/`.
+`/papers/sg-sugars/`.
 
 ---
 
@@ -309,36 +304,26 @@ Open `code-of-conduct.md` and edit the text. It is ordinary Markdown
 (see [section 6](#6-formatting-cheat-sheet-markdown)). Leave the
 `<div …>` line at the top and `</div>` at the bottom in place.
 
-### 5.9 Edit the Teaching page / add a course
-
-- Edit the Bio119 course in `teaching-2/bio119.md`.
-- To **add a new course**:
-  1. Create a new file in `teaching-2/`, e.g. `bio200.md`, by copying the top
-     of `bio119.md` and changing the `title` and `permalink`
-     (e.g. `permalink: /teaching-2/bio200/`).
-  2. Open `teaching-2/index.html` and copy the `<a class="card" …> … </a>`
-     block, changing the link, image and title to the new course.
-
-### 5.10 Edit the "Join Us" section
+### 5.9 Edit the "Join Us" section
 
 The "Join Us @ UC Riverside" text (graduate, undergraduate and postdoc
 information, plus the Google Form links) is at the bottom of `team.html`.
 Edit the text between the `<p>` tags, or change a link by editing the
 address inside `href="…"`.
 
-### 5.11 Change the menu
+### 5.10 Change the menu
 
 Open `_data/navigation.yml`. Each item has a `title` and a `url`. An item with
 `children:` becomes a drop-down menu (like "Lab", which holds "Code of Conduct").
 To add a page to the menu, add another `- title: … / url: …` pair; the `url`
 must match the page's `permalink`.
 
-### 5.12 Change the email, Twitter/X or GitHub links
+### 5.11 Change the email, Twitter/X or GitHub links
 
 Open `_config.yml` and edit `email`, `twitter_username` or `github_username`.
 These are used in the header, footer, and the postdoc "Contact" button.
 
-### 5.13 Change colors and fonts
+### 5.12 Change colors and fonts
 
 Open `assets/css/style.css`. The block at the top controls the look:
 
@@ -496,8 +481,9 @@ Make sure the file is inside `_papers/`, ends in `.md`, and has `title`,
 ## 12. Notes on the move from Squarespace
 
 This site was copied from <https://www.soginlab.com/> in December 2026.
-All page text, photos, papers, the Bio119 course page and Sophie MacVittie's
-CV were brought over. Differences from the Squarespace version:
+All page text, photos, papers and Sophie MacVittie's CV were brought over.
+The Teaching page (Bio119) was later removed at the lab's request; it can be
+restored from the repository history if needed. Differences from the Squarespace version:
 
 - The empty shopping-cart icon was dropped (there is no store).
 - A few typos were corrected: "Principle" → "Principal" Investigator,
