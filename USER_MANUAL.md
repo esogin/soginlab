@@ -26,7 +26,7 @@ in a web browser on github.com.
    - [Edit the Code of Conduct](#58-edit-the-code-of-conduct)
    - [Edit the "Join Us" section](#59-edit-the-join-us-section)
    - [Change the menu](#510-change-the-menu)
-   - [Change the email, Twitter/X or GitHub links](#511-change-the-email-twitterx-or-github-links)
+   - [Change the email or GitHub link](#511-change-the-email-or-github-link)
    - [Change colors and fonts](#512-change-colors-and-fonts)
 6. [Formatting cheat sheet (Markdown)](#6-formatting-cheat-sheet-markdown)
 7. [Rules for the `.yml` data files](#7-rules-for-the-yml-data-files)
@@ -318,9 +318,9 @@ Open `_data/navigation.yml`. Each item has a `title` and a `url`. An item with
 To add a page to the menu, add another `- title: … / url: …` pair; the `url`
 must match the page's `permalink`.
 
-### 5.11 Change the email, Twitter/X or GitHub links
+### 5.11 Change the email or GitHub link
 
-Open `_config.yml` and edit `email`, `twitter_username` or `github_username`.
+Open `_config.yml` and edit `email` or `github_username`.
 These are used in the header, footer, and the postdoc "Contact" button.
 
 ### 5.12 Change colors and fonts
@@ -486,6 +486,7 @@ The Teaching page (Bio119) was later removed at the lab's request; it can be
 restored from the repository history if needed. Differences from the Squarespace version:
 
 - The empty shopping-cart icon was dropped (there is no store).
+- The Twitter/X link and icon were removed at the lab's request.
 - A few typos were corrected: "Principle" → "Principal" Investigator,
   "Gradaute" → "Graduate", "full fill" → "fulfill", "preforming" →
   "performing", "difference paces" → "different paces", "no longer then" →
