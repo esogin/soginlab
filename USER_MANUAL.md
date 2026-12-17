@@ -291,8 +291,10 @@ No other file needs editing.
   them. To keep them black and white on hover, delete the line marked
   `delete this line…` in `assets/css/style.css`; to show them in color all
   the time, also delete `filter: grayscale(100%);` on the line above it.
-- The dark background behind the gallery is `background: #1c1c1c;` in the
-  `.gallery` section of `assets/css/style.css`.
+- The black background behind the gallery and the "All life exchanges…" text
+  is set by `--dark: #111;` at the top of `assets/css/style.css`. That text
+  block and its Research button are styled under `.mission` in the same file
+  (`.mission h3` = text size, `.mission .button` = button size).
 
 **Change the headline or mission text:** open `index.html` and edit the
 sentences. Words wrapped in `<strong>…</strong>` appear bold. The text sizes
