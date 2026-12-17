@@ -1,0 +1,16 @@
+---
+title: Papers
+permalink: /papers/
+---
+<!-- Each paper is a file in the _papers folder. Newest "date" is shown first. -->
+<div class="container">
+  <div class="card-grid">
+    {% assign papers = site.papers | sort: 'date' | reverse %}
+    {% for p in papers %}
+      <a class="card" href="{{ p.url | relative_url }}">
+        <img src="{{ p.image | default: '/assets/images/papers/default.png' | relative_url }}" alt="" loading="lazy">
+        <h3>{{ p.short_title }}</h3>
+      </a>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------
+# Site settings for the Sogin Lab website.
+# After editing this file, GitHub rebuilds the site automatically
+# (usually within 1-2 minutes). See USER_MANUAL.md for help.
+# ---------------------------------------------------------------
+title: Sogin Lab @UC Riverside
+description: >-
+  Exploring how environment and host processes shape the assemblage of
+  complex microbiomes across marine ecosystems.
+
+# Web address. If the repository is renamed or a custom domain is added,
+# update these two lines (see USER_MANUAL.md, "Using a custom domain").
+url: "https://esogin.github.io"
+baseurl: "/soginlab"
+
+# Contact and social links (shown in the header and footer)
+email: maggies@ucr.edu
+twitter_username: MaggieSogin
+github_username: soginlab
+copyright_name: Sogin Lab
+
+# Publications are stored one-per-file in the _papers folder.
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  - scope: { path: "", type: papers }
+    values: { layout: paper }
+
+future: true   # show papers even if their date is in the future
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - USER_MANUAL.md
+  - README.md
+  - LICENSE

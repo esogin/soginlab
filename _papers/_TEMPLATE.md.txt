@@ -1,0 +1,16 @@
+---
+# COPY THIS FILE to add a new paper (see USER_MANUAL.md, "Add a paper").
+# Save the copy in this folder with a short name ending in .md,
+# e.g. smith-et-al-2027.md  -> it will appear at /papers/smith-et-al-2027/
+title: "Full title of the paper"
+short_title: "Smith et al. 2027 Journal"      # label under the thumbnail
+date: 2027-01-15                              # newest date = shown first
+authors: "First Author, Second Author, E. Maggie Sogin"
+citation: "Journal Name (2027)"               # optional
+link: "https://doi.org/10.xxxx/xxxxx"         # optional
+image: /assets/images/papers/smith-2027.jpg   # optional thumbnail (square looks best)
+figure: /assets/images/papers/smith-2027-figure.jpg   # optional large figure
+---
+### Abstract
+
+Paste the abstract here. Use *asterisks* for italics (species names).

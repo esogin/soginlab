@@ -1,0 +1,8 @@
+<div class="member">
+  {% if include.m.photo %}<img src="{{ include.m.photo | relative_url }}" alt="{{ include.m.name }}" loading="lazy">{% endif %}
+  <h3>{{ include.m.name }}</h3>
+  {% if include.m.role %}<p class="role">{{ include.m.role }}</p>{% endif %}
+  {% if include.m.bio %}<div class="bio">{{ include.m.bio | markdownify }}</div>{% endif %}
+  {% if include.m.email %}<p class="email">Email: {{ include.m.email }}</p>{% endif %}
+  {% if include.m.cv %}<p><a href="{{ include.m.cv | relative_url }}">Curriculum Vitae - PDF Download</a></p>{% endif %}
+</div>

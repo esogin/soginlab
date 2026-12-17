@@ -1,0 +1,21 @@
+<header class="site-header">
+  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="{{ site.title }}"></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=document.querySelector('.site-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">&#9776;</button>
+  <nav class="site-nav">
+    {% for item in site.data.navigation %}
+      {% if item.children %}
+        <div class="nav-folder">
+          <span class="nav-item" tabindex="0">{{ item.title }}</span>
+          <div class="nav-dropdown">
+            {% for child in item.children %}
+              <a class="nav-item{% if page.url == child.url %} active{% endif %}" href="{{ child.url | relative_url }}">{{ child.title }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      {% else %}
+        <a class="nav-item{% if page.url contains item.url %} active{% endif %}" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% endif %}
+    {% endfor %}
+    <span class="socials">{% include social.html %}</span>
+  </nav>
+</header>

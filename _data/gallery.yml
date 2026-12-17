@@ -1,0 +1,24 @@
+# Photos in the strip on the home page, in display order.
+# To add one: upload the photo to assets/images/gallery/ and add two lines below.
+- image: /assets/images/gallery/01.jpg
+  alt: Seagrass meadow fieldwork
+- image: /assets/images/gallery/02.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/03.jpg
+  alt: Sea anemone
+- image: /assets/images/gallery/04.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/05.jpg
+  alt: Fieldwork
+- image: /assets/images/gallery/06.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/07.jpg
+  alt: Seagrass
+- image: /assets/images/gallery/08.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/09.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/10.jpg
+  alt: Sogin Lab
+- image: /assets/images/gallery/11.jpg
+  alt: Sogin Lab

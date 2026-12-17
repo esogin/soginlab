@@ -1,0 +1,31 @@
+---
+title: Team
+permalink: /team/
+---
+<div class="container">
+  <h2>Current Lab Members</h2>
+  <div class="team-grid">
+    {% for m in site.data.team.current %}{% include member.html m=m %}{% endfor %}
+  </div>
+
+  <h2>Lab Alumni</h2>
+  <div class="team-grid alumni">
+    {% for m in site.data.team.alumni %}{% include member.html m=m %}{% endfor %}
+  </div>
+
+  <section class="join">
+    <h1>Join Us @ UC Riverside</h1>
+
+    <h3>For Graduate Students</h3>
+    <p>Please contact Maggie for more information about graduate programs at UCR.</p>
+    <p>If you are interested in joining the lab, please make sure to read our <a href="{{ '/code-of-conduct/' | relative_url }}">code of conduct page</a> prior to reaching out and then fill out our <a href="https://docs.google.com/forms/d/e/1FAIpQLSdvFsGH89XIaBQu-HscVT5T_GAMHTwgqpd6e0FtVowB7Z2DhA/viewform?usp=sf_link">Graduate Student Interest Form</a>.</p>
+
+    <h3>For Undergraduates</h3>
+    <p>We are excited to welcome UC Riverside undergraduates to the lab. If you are an undergraduate student and curious about doing research, please contact us using this form:</p>
+    <p><a class="button" href="https://docs.google.com/forms/d/15xCe75ITUpDL0K91zZxYrqVPgUZxOLIWVOyShqoeFHw/viewform">Undergrad Interest Form</a></p>
+
+    <h3>For Postdocs</h3>
+    <p>We are excited to discuss post-doc opportunities with you. If you are interested in doing a post-doc in the Sogin Lab please send us an email.</p>
+    <p><a class="button" href="mailto:{{ site.email }}?subject=Post-doc%20interest">Contact</a></p>
+  </section>
+</div>

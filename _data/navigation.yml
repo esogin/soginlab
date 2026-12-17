@@ -1,0 +1,14 @@
+# Top menu. Order here = order on the site.
+# A menu item with "children" becomes a drop-down.
+- title: Team
+  url: /team/
+- title: Lab
+  children:
+    - title: Code of Conduct
+      url: /code-of-conduct/
+- title: Projects
+  url: /projects/
+- title: Papers
+  url: /papers/
+- title: Teaching
+  url: /teaching-2/

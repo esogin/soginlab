@@ -1,0 +1,18 @@
+---
+title: Home
+---
+<section class="hero">
+  <h1>Exploring <strong>how environment</strong> and <strong>host processes</strong> shape the assemblage of <strong>complex microbiomes</strong> across <strong>marine ecosystems</strong>.</h1>
+</section>
+
+<!-- Photos come from _data/gallery.yml -->
+<section class="gallery">
+  {% for photo in site.data.gallery %}
+    <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+  {% endfor %}
+</section>
+
+<section class="mission">
+  <h3><strong>All life exchanges molecules with the environment</strong>. These molecules link organisms and impact the function, health, and sustainability of ecosystems. As microbial ecologists, we study how microorganisms interact with one another, eukaryotic hosts, and their habitat.</h3>
+  <p><a class="button" href="{{ '/projects/' | relative_url }}">Research</a></p>
+</section>

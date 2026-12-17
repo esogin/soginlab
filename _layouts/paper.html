@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign papers = site.papers | sort: 'date' | reverse %}
+{% for p in papers %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+<article class="paper container narrow">
+  <h1>{{ page.title }}</h1>
+  {% if page.authors %}<p class="authors">{{ page.authors }}</p>{% endif %}
+  {% if page.citation %}<p class="citation">{{ page.citation }}</p>{% endif %}
+  {% if page.link %}<p class="paper-link"><a href="{{ page.link }}">{{ page.link_text | default: 'Read the paper' }} &rarr;</a></p>{% endif %}
+  {% if page.figure %}<img class="figure" src="{{ page.figure | relative_url }}" alt="Figure from {{ page.short_title }}">{% endif %}
+  <div class="abstract">{{ content }}</div>
+</article>
+<nav class="pager container narrow">
+  {% assign prev_i = idx | minus: 1 %}{% assign next_i = idx | plus: 1 %}
+  <div>{% if idx > 0 %}{% assign p = papers[prev_i] %}<a href="{{ p.url | relative_url }}"><small>Previous</small><br>{{ p.short_title }}</a>{% endif %}</div>
+  <div class="right">{% if next_i < papers.size %}{% assign p = papers[next_i] %}<a href="{{ p.url | relative_url }}"><small>Next</small><br>{{ p.short_title }}</a>{% endif %}</div>
+</nav>

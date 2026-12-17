@@ -1,0 +1,122 @@
+# ---------------------------------------------------------------
+# Lab members shown on the Team page.
+#   - "current" = Current Lab Members, "alumni" = Lab Alumni
+#   - Order here = order on the page.
+#   - Photos live in assets/images/team/ (square photos look best).
+#   - "bio" can be several paragraphs; keep the "|" and indent each line.
+#   - Leave out any field you don't need (email, cv, ...).
+# See USER_MANUAL.md for step-by-step instructions.
+# ---------------------------------------------------------------
+current:
+  - name: Dr. Maggie Sogin
+    role: Principal Investigator
+    photo: /assets/images/team/maggie-sogin.jpg
+    bio: |
+      **Desk Jockey** and **Ocean Lover.** Maggie obtained her Sc.B in Marine biology at Brown University and her Ph.D. at University of Hawaii.
+
+      Maggie enjoys being outside whenever possible, when outside the lab she can usually be found rock climbing or camping with her dog, husband and daughter.
+    email: maggies [at] ucr.edu
+
+  - name: Diane-Marie Brache-Smith
+    role: PhD
+    photo: /assets/images/team/diane-marie-brache-smith.jpg
+    bio: |
+      **Seagrass Protector** and **Microbial Enthusiast.** Diane obtained her B.S. in Biology with a concentration in Biotechnology at Miami Dade College.
+
+      Diane can often be found in the wild, camping, hiking, scuba diving, biking, surfing, or snowboarding. She needs to be watered often and exposed to the sun.
+    email: dbrache-smith [at] ucmerced.edu
+
+  - name: Sophie MacVittie
+    role: Doctoral Candidate
+    photo: /assets/images/team/sophie-macvittie.jpg
+    bio: |
+      **Mother to Aiptasia.** Sophie obtained her B.S. in Marine Science at Eckerd College.
+
+      Outside the lab, Sophie enjoys hiking, scuba diving, and cooking.
+    email: smacvittie [at] ucmerced.edu
+    cv: /assets/files/MACVITTIE_CV22.pdf
+
+  - name: Mara Schwiesow
+    role: Doctoral Candidate
+    photo: /assets/images/team/mara-schwiesow.jpg
+    bio: |
+      **Ocean Wonderer** and **Symbiosis Investigator.**
+
+      Mara Schwiesow obtained a B.A. in both Biochemistry and Molecular Biology and Philosophy from Cornell College.
+
+      Mara enjoys skiing, whitewater rafting, and hiking when she's not in lab.
+    email: mschwiesow [at] ucmerced.edu
+
+  - name: Dr. Vivian Rojas
+    role: Postdoctoral Scholar
+    photo: /assets/images/team/vivian-rojas.jpg
+    bio: |
+      **Metabolic Maven** and **Germ Guru.** Vivian obtained her B.S. in Microbiology at The University of Texas at Arlington and her Ph.D. at The University of Texas Southwestern Medical Center. During her Ph.D. training she studied how *Salmonella* Typhimurium, a pathogen that causes intestinal colitis, perceives the changing metabolic landscape of the gut to successfully cause disease.
+
+      Outside of the lab, Vivian loves to travel and is usually found cooking, baking, and spending time with her partner and their pets.
+
+  - name: Emma Deen
+    role: Doctoral Student
+    photo: /assets/images/team/emma-deen.jpg
+    bio: |
+      Emma obtained her B.S. in Evolution, Ecology, and Biodiversity with a minor in Spanish from UC Davis. When not in the lab, Emma enjoys hiking, exploring new places, and spending time along the coast, especially at the beach.
+    email: emmadeen [at] ucmerced.edu
+
+  - name: Helaina Lindsey
+    role: Animal Technician
+    photo: /assets/images/team/helaina-lindsey.jpg
+    bio: |
+      Helaina obtained her B.S. in Marine Biology with a minor in Earth Sciences from UC Santa Cruz. Her career in animal care began in undergrad, volunteering at the Tuna Research and Conservation Center for the Monterey Bay Aquarium, caring for bluefin and yellowfin tuna. Though she has a lifelong obsession with marine fauna, no animal is safe from her. Her hobbies include bird watching, lizard catching, tide pooling, and bone collecting.
+
+  - name: Matthew Corona
+    role: Undergraduate Student
+    photo: /assets/images/team/matthew-corona.jpg
+    bio: |
+      Matthew Corona is an undergraduate student expected to graduate in the spring of 2027 with a B.S. in Molecular Cellular Biology. Matthew enjoys collecting vinyl records, playing baseball, and propagating his own moss for terrariums.
+
+  - name: Grace Black
+    role: Jr. Specialist
+    photo: /assets/images/team/grace-black.jpg
+    bio: |
+      Grace obtained my B.S. in Biotechnology from UC Davis. Outside of the lab Grace enjoys listening to music, wandering new places, and researching random whims.
+
+  - name: Omar Mora Padilla
+    role: Undergraduate Student
+    photo: /assets/images/team/omar-mora-padilla.jpg
+    bio: |
+      Omar Mora Padilla is an undergraduate at UC Merced and is expected to graduate with a B.S in biochemistry in Spring of 2029. Outside the lab, Omar enjoys spending time with family, video games, and taking care of animals.
+
+  - name: Chris Mulligan
+    role: Postdoctoral Scholar
+    photo: /assets/images/team/chris-mulligan.jpg
+    bio: |
+      **Intertidal Wanderer** and **Naturalist of Little Things.** Chris obtained his B.A. in Ecology and Evolutionary Biology from CU Boulder and a Ph.D from UC Davis in Earth and Planetary Sciences. His doctoral work focused on using lipids to study the ecology of organisms and their microbiomes, in both the fossil record and for conservation biology. In his free time, Chris enjoys hiking, nature photography, illustrating, and taking care of his many houseplants.
+
+alumni:
+  - name: Gina Chaput
+    role: Former Postdoc, now faculty at Sonoma State University
+    photo: /assets/images/team/gina-chaput.jpg
+  - name: Hailey Hatch-West
+    role: Former Lab Tech, now GRFP fellow at UH Manoa
+    photo: /assets/images/team/hailey-hatch-west.jpg
+  - name: Kaden Muffett
+    role: Former postdoc in the lab
+    photo: /assets/images/team/kaden-muffett.jpg
+  - name: Jackie Badillo
+    role: Former Undergrad
+    photo: /assets/images/team/jackie-badillo.jpg
+    bio: Graduated Spring 2025
+  - name: Saray Madea
+    role: Former Undergrad
+    photo: /assets/images/team/saray-maeda.jpg
+  - name: Kristal Navarro
+    role: Former Undergrad
+    photo: /assets/images/team/kristal-navarro.jpg
+    bio: Graduated Spring 2023
+  - name: David Smyth
+    role: Former Undergrad
+    photo: /assets/images/team/david-smyth.jpg
+  - name: Saam Doroodian
+    role: Former Undergrad
+    photo: /assets/images/team/saam-doroodian.jpg
+    bio: Graduated Spring 2022
